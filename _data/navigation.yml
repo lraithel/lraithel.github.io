@@ -3,7 +3,7 @@ main:
     url: /#research
   - title: "Publications"
     url: /#publications
-  - title: "Data"
+  - title: "Datasets & Code"
     url: /#data
   - title: "Talks"
     url: /#talks

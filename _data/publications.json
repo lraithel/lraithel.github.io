@@ -18,8 +18,48 @@
    "venue": "EACL 2027, to appear",
    "year": 2027,
    "kind": "conference",
-   "equal_contrib_count": 2,
+   "equal_contrib": [
+    "Christoph Otto",
+    "Antonin Meyer",
+    "Lisa Raithel"
+   ],
    "links": []
+  },
+  {
+   "title": "VESTIGE: What De-identification Leaves Behind in Multilingual Healthcare Communication",
+   "authors": [
+    "Christoph Otto",
+    "Antonin Meyer",
+    "Vera Czehmann",
+    "Matthieu Le Cauchois",
+    "Adèle Lutun",
+    "Katharina Kersting",
+    "Elisabeth Eberle",
+    "Sebastian Möller",
+    "Lisa Raithel"
+   ],
+   "venue": "Hugging Face and GitHub",
+   "year": 2026,
+   "kind": "dataset",
+   "equal_contrib": [
+    "Christoph Otto",
+    "Antonin Meyer",
+    "Lisa Raithel"
+   ],
+   "links": [
+    {
+     "label": "Data",
+     "url": "https://hf.co/collections/doctolib-lab/vestige"
+    },
+    {
+     "label": "Models",
+     "url": "https://hf.co/collections/DFKI-SLT/vestige"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/DFKI-NLP/vestige"
+    }
+   ]
   },
   {
    "title": "Real-world deployment and longitudinal evaluation of a human-in-the-loop telemedicine communication support system",
@@ -159,7 +199,10 @@
    "venue": "LEGAL2026 & CALD-pseudo 2026, LREC 2026",
    "year": 2026,
    "kind": "workshop",
-   "equal_contrib_count": 2,
+   "equal_contrib": [
+    "Christoph Otto",
+    "Ibrahim Baroud"
+   ],
    "links": [
     {
      "label": "ACL Anthology",
@@ -181,7 +224,10 @@
    "venue": "BMC Medical Informatics and Decision Making, 25(1):359",
    "year": 2025,
    "kind": "journal",
-   "equal_contrib_count": 2,
+   "equal_contrib": [
+    "Lisa Raithel",
+    "Johann Frei"
+   ],
    "links": [
     {
      "label": "DOI",
@@ -348,7 +394,10 @@
    "venue": "LREC-COLING 2024",
    "year": 2024,
    "kind": "conference",
-   "equal_contrib_count": 2,
+   "equal_contrib": [
+    "Lisa Raithel",
+    "Hui-Syuan Yeh"
+   ],
    "links": [
     {
      "label": "ACL Anthology",
@@ -428,7 +477,10 @@
    "venue": "CALD-pseudo 2024",
    "year": 2024,
    "kind": "conference",
-   "equal_contrib_count": 2,
+   "equal_contrib": [
+    "Tomohiro Nishiyama",
+    "Lisa Raithel"
+   ],
    "links": [
     {
      "label": "ACL Anthology",
@@ -547,7 +599,10 @@
    "venue": "RepEval@NAACL 2019",
    "year": 2019,
    "kind": "workshop",
-   "equal_contrib_count": 2,
+   "equal_contrib": [
+    "Robert Schwarzenberg",
+    "Lisa Raithel"
+   ],
    "links": [
     {
      "label": "ACL Anthology",
