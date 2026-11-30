@@ -91,7 +91,7 @@ author_profile: true
 
 <section id="data" markdown="1">
 
-## Data
+## Datasets &amp; Code
 {: #data-title}
 
 {% assign datasets = site.data.publications.entries | where: "kind", "dataset" %}

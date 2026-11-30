@@ -22,6 +22,38 @@
    "links": []
   },
   {
+   "title": "VESTIGE: Multilingual Benchmark for De-identification and Re-identification Risk Assessment",
+   "authors": [
+    "Christoph Otto",
+    "Antonin Meyer",
+    "Vera Czehmann",
+    "Matthieu Le Cauchois",
+    "Adèle Lutun",
+    "Katharina Kersting",
+    "Elisabeth Eberle",
+    "Sebastian Möller",
+    "Lisa Raithel"
+   ],
+   "venue": "Hugging Face and GitHub",
+   "year": 2026,
+   "kind": "dataset",
+   "equal_contrib_count": 2,
+   "links": [
+    {
+     "label": "Data",
+     "url": "https://hf.co/collections/doctolib-lab/vestige"
+    },
+    {
+     "label": "Models",
+     "url": "https://hf.co/collections/DFKI-SLT/vestige"
+    },
+    {
+     "label": "Code",
+     "url": "https://github.com/DFKI-NLP/vestige"
+    }
+   ]
+  },
+  {
    "title": "Real-world deployment and longitudinal evaluation of a human-in-the-loop telemedicine communication support system",
    "authors": [
     "Roland Roller",
